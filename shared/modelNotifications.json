@@ -1,0 +1,182 @@
+[
+  {
+    "id": "d50ce7b1-839a-4218-869e-1320726e75b1",
+    "title": "Claude Opus 4.1 (batch) dihentikan",
+    "body": "Pertanyaan untuk model ini sekarang dijawab oleh Claude Opus 4.1.",
+    "created_at": "2026-12-28T13:43:56.670187+00:00"
+  },
+  {
+    "id": "a61f85e7-add3-4d5b-9fd0-cfe4cf6dc942",
+    "title": "Gemini 2.5 Pro Preview 06-05 dihentikan",
+    "body": "Pertanyaan untuk model ini sekarang dijawab oleh Nano Banana (Gemini 2.5 Flash Image).",
+    "created_at": "2026-12-28T13:43:56.670187+00:00"
+  },
+  {
+    "id": "5199cc54-f08f-47f4-8a40-00db31c44fd5",
+    "title": "Nano Banana Pro (Gemini 3 Pro Image Preview) dihentikan",
+    "body": "Pertanyaan untuk model ini sekarang dijawab oleh Nano Banana Pro (Gemini 3 Pro Image).",
+    "created_at": "2026-12-28T13:43:56.670187+00:00"
+  },
+  {
+    "id": "d788eb7d-e9e8-4a82-8ae6-e8877828001b",
+    "title": "Nano Banana 2 (Gemini 3.1 Flash Image Preview) dihentikan",
+    "body": "Pertanyaan untuk model ini sekarang dijawab oleh Nano Banana 2 (Gemini 3.1 Flash Image).",
+    "created_at": "2026-12-28T13:43:56.670187+00:00"
+  },
+  {
+    "id": "a7a9e62b-749e-4462-86dc-85e25b320cce",
+    "title": "Gemini 3.1 Flash Lite Preview dihentikan",
+    "body": "Pertanyaan untuk model ini sekarang dijawab oleh Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image).",
+    "created_at": "2026-12-28T13:43:56.670187+00:00"
+  },
+  {
+    "id": "c6190ad3-af85-430a-9f79-345c4af90e06",
+    "title": "Model baru: Muse Glimmer 1.5 (TEE)",
+    "body": "meta · sudah bisa dipilih di daftar model.",
+    "created_at": "2026-12-28T07:26:02.646878+00:00"
+  },
+  {
+    "id": "d337f38b-bb97-436a-9a94-785ffb3a212e",
+    "title": "Model baru: Kimi K3.2 Flash",
+    "body": "moonshotai · sudah bisa dipilih di daftar model.",
+    "created_at": "2026-12-27T04:23:29.19494+00:00"
+  },
+  {
+    "id": "d6151796-dc56-417b-b74c-c7e87f12604c",
+    "title": "Model baru: Hy4.1 flash (TEE)",
+    "body": "tencent · sudah bisa dipilih di daftar model.",
+    "created_at": "2026-12-27T04:23:29.19494+00:00"
+  },
+  {
+    "id": "57c8d630-38a4-4903-85d9-41a7fd7d4cdf",
+    "title": "Model baru: Qwen3 Coder Next (TEE)",
+    "body": "qwen · sudah bisa dipilih di daftar model.",
+    "created_at": "2026-12-27T04:23:29.19494+00:00"
+  },
+  {
+    "id": "226c5bd5-4404-4c61-97e0-35e0d0fb3592",
+    "title": "Model baru: DeepSeek V3.2 (TEE)",
+    "body": "deepseek · sudah bisa dipilih di daftar model.",
+    "created_at": "2026-12-27T04:23:29.19494+00:00"
+  },
+  {
+    "id": "10af6225-e1ff-4d84-9104-8779dc2f9da5",
+    "title": "Model baru: Qwen3 VL 30B A3B Instruct (TEE)",
+    "body": "qwen · sudah bisa dipilih di daftar model.",
+    "created_at": "2026-12-27T04:23:29.19494+00:00"
+  },
+  {
+    "id": "b8667a52-1567-4df8-88b1-4c127a7028ea",
+    "title": "Model baru: gpt-oss-120b (TEE)",
+    "body": "openai · sudah bisa dipilih di daftar model.",
+    "created_at": "2026-12-27T04:23:29.19494+00:00"
+  },
+  {
+    "id": "f5c27d2b-7dd0-4542-887d-087a8919c2ba",
+    "title": "Model baru: Qwen3 30B A3B Instruct 2507 (TEE)",
+    "body": "qwen · sudah bisa dipilih di daftar model.",
+    "created_at": "2026-12-27T04:23:29.19494+00:00"
+  },
+  {
+    "id": "c5a4f8fe-75db-41ca-8815-1d19d5677197",
+    "title": "Model baru: Mistral Nemo (TEE)",
+    "body": "mistralai · sudah bisa dipilih di daftar model.",
+    "created_at": "2026-12-27T04:23:29.19494+00:00"
+  },
+  {
+    "id": "a79331ec-f9cb-47ac-861d-eba8c00f0a03",
+    "title": "Kimi Latest (TEE) dihentikan",
+    "body": "Pertanyaan untuk model ini sekarang dijawab oleh Kimi Latest.",
+    "created_at": "2026-12-27T04:23:29.19494+00:00"
+  },
+  {
+    "id": "32185bed-2bf6-4327-b904-4c3a420fad5f",
+    "title": "Kimi K3 (TEE) dihentikan",
+    "body": "Pertanyaan untuk model ini sekarang dijawab oleh Kimi K3 (batch).",
+    "created_at": "2026-12-27T04:23:29.19494+00:00"
+  },
+  {
+    "id": "3145fbc0-ceff-44d5-bcc9-258c9ebd5b64",
+    "title": "Model baru: Hy4.1 flash",
+    "body": "tencent · sudah bisa dipilih di daftar model.",
+    "created_at": "2026-12-25T06:40:34.246629+00:00"
+  },
+  {
+    "id": "931d9040-7f71-4dd4-aef9-556f2489ffd4",
+    "title": "Model baru: Toolcall Fast",
+    "body": "scaledown · sudah bisa dipilih di daftar model.",
+    "created_at": "2026-12-25T06:40:34.246629+00:00"
+  },
+  {
+    "id": "151ff6a7-370c-4fd1-afa4-965096ea75eb",
+    "title": "Inkling Small dihentikan",
+    "body": "Pertanyaan untuk model ini sekarang dijawab oleh Inkling Small (batch).",
+    "created_at": "2026-12-25T06:40:34.246629+00:00"
+  },
+  {
+    "id": "fa86fc76-0942-4c97-9c18-2b4def82695e",
+    "title": "Model baru: Claude Opus 5.6 (batch)",
+    "body": "anthropic · sudah bisa dipilih di daftar model.",
+    "created_at": "2026-12-23T02:51:30.739437+00:00"
+  },
+  {
+    "id": "ace29bc0-ec76-4988-b507-17b885d63808",
+    "title": "Model baru: Claude Sonnet 5.6 (batch)",
+    "body": "anthropic · sudah bisa dipilih di daftar model.",
+    "created_at": "2026-12-23T02:51:30.739437+00:00"
+  },
+  {
+    "id": "baf4ea90-3964-46d6-a51b-230ace257388",
+    "title": "Model baru: Nano Banana 3 (batch)",
+    "body": "google · sudah bisa dipilih di daftar model.",
+    "created_at": "2026-12-23T02:51:30.739437+00:00"
+  },
+  {
+    "id": "2a80d46d-6735-4473-a531-9999266df833",
+    "title": "Model baru: Particle-1 (free)",
+    "body": "particle-ai · sudah bisa dipilih di daftar model.",
+    "created_at": "2026-12-23T02:51:30.739437+00:00"
+  },
+  {
+    "id": "d1dfdad0-5e4f-4cbd-be50-e5a0b7acd182",
+    "title": "Ling 3.0 Flash dihentikan",
+    "body": "Pertanyaan untuk model ini sekarang dijawab oleh Ling 3.2 Air.",
+    "created_at": "2026-12-23T02:51:30.739437+00:00"
+  },
+  {
+    "id": "2d889e10-499e-47b4-a1c7-057dbee5b2be",
+    "title": "Hermes 4 405B dihentikan",
+    "body": "Pertanyaan untuk model ini sekarang dijawab oleh Auto Router.",
+    "created_at": "2026-12-23T02:51:30.739437+00:00"
+  },
+  {
+    "id": "bdec2d67-a044-42f2-9615-f500142b42e9",
+    "title": "Nemotron 3 Nano 30B A3B dihentikan",
+    "body": "Pertanyaan untuk model ini sekarang dijawab oleh Nemotron 3 Nano Omni (free).",
+    "created_at": "2026-12-23T02:51:30.739437+00:00"
+  },
+  {
+    "id": "e42717db-e2aa-4fce-953b-ee4d47214ae2",
+    "title": "Toolcall Fast (free) dihentikan",
+    "body": "Pertanyaan untuk model ini sekarang dijawab oleh Toolcall (free).",
+    "created_at": "2026-12-23T02:51:30.739437+00:00"
+  },
+  {
+    "id": "a09a0b85-9926-457c-ad5a-ed46e06ff94a",
+    "title": "Model baru: GPT-6.2 Cyber",
+    "body": "openai · sudah bisa dipilih di daftar model.",
+    "created_at": "2026-12-22T07:26:17.249753+00:00"
+  },
+  {
+    "id": "cd3d7b5e-6b17-47bd-8693-50304f72e23f",
+    "title": "Model baru: Claude Opus 5.6",
+    "body": "anthropic · sudah bisa dipilih di daftar model.",
+    "created_at": "2026-12-22T07:26:17.249753+00:00"
+  },
+  {
+    "id": "e3d6f8b3-7e2e-4472-9f41-594832768c94",
+    "title": "Model baru: Claude Sonnet 5.6",
+    "body": "anthropic · sudah bisa dipilih di daftar model.",
+    "created_at": "2026-12-22T07:26:17.249753+00:00"
+  }
+]

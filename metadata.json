@@ -1,0 +1,6 @@
+{
+  "name": "AI Chat Hub",
+  "description": "Chat, compare, benchmark, and battle 2,875 AI chat models across 160 providers with distinct personas, response modes, LMArena-style leaderboard, and dual-mode accounts.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
